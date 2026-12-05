@@ -54,6 +54,7 @@ pexels_video_*.mp4
 
 # Scratch/debug scripts
 scratch/
+.scratch/
 
 # Internal docs (strategy, handoffs, playbooks — not shipped)
 internal/
